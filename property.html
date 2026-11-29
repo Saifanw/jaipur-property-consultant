@@ -660,7 +660,7 @@ try{
     const [A,Au]=await Promise.all([import("https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js"),import("https://www.gstatic.com/firebasejs/12.3.0/firebase-auth.js")]);
     const app=A.getApps().find(x=>x.name==="[DEFAULT]")||A.initializeApp({apiKey:"AIzaSyBVkbB7kLROVu_dB-ghT906PHRSq2kscnU",authDomain:"jaipur-property-consultant.firebaseapp.com",projectId:"jaipur-property-consultant",storageBucket:"jaipur-property-consultant.firebasestorage.app",messagingSenderId:"502971407075",appId:"1:502971407075:web:ee4dabc90db9f592ebc3d6"});
     Au.onAuthStateChanged(Au.getAuth(app),u=>{
-      if(!u||String(u.email||"").toLowerCase()!=="saif.anwar1618@gmail.com"||document.getElementById("admPill"))return;
+      if(!u||!["saif.anwar1618@gmail.com","fzanwar3@gmail.com"].includes(String(u.email||"").toLowerCase())||document.getElementById("admPill"))return;
       const d=document.createElement("div");d.id="admPill";
       d.style.cssText="position:fixed;left:14px;bottom:84px;z-index:2500;display:flex;gap:8px";
       const a="color:#fff;font:700 14px/1 Inter,system-ui,sans-serif;padding:12px 16px;border-radius:999px;text-decoration:none;box-shadow:0 8px 22px rgba(47,91,255,.45)";

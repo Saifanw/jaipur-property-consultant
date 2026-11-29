@@ -281,7 +281,7 @@ import{getFirestore,collection,addDoc,doc,setDoc,updateDoc,onSnapshot,serverTime
 
 /* Same Firebase project + same collection (crmContacts) as admin.html — no data migration needed */
 const app=initializeApp({apiKey:"AIzaSyBVkbB7kLROVu_dB-ghT906PHRSq2kscnU",authDomain:"jaipur-property-consultant.firebaseapp.com",projectId:"jaipur-property-consultant",storageBucket:"jaipur-property-consultant.firebasestorage.app",messagingSenderId:"502971407075",appId:"1:502971407075:web:ee4dabc90db9f592ebc3d6"});
-const ADMIN_EMAILS=["saif.anwar1618@gmail.com"];
+const ADMIN_EMAILS=["saif.anwar1618@gmail.com","fzanwar3@gmail.com"];
 const auth=getAuth(app),db=getFirestore(app),COL="crmContacts";
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));

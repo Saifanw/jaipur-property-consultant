@@ -236,8 +236,7 @@ kbd{border:1px solid var(--line);border-bottom-width:2px;background:#fff;border-
 <header class="top"><div class="top-in">
   <div class="brand"><span class="logo">JPC</span>Property Desk</div>
   <nav class="nav" id="nav">
-    <button class="on" data-v="dash">📊 Dashboard</button>
-    <button data-v="props">🏘 Properties</button>
+    <button class="on" data-v="props">🏘 Properties</button>
     <button data-v="contacts">👥 Contacts</button>
     <button data-v="follow">📅 Follow-ups <span class="pill hidden" id="navFu">0</span></button>
     <button data-v="inbox">📥 Inbox <span class="pill hidden" id="navIn">0</span></button>
@@ -259,7 +258,7 @@ kbd{border:1px solid var(--line);border-bottom-width:2px;background:#fff;border-
     <div id="err" class="err hidden"></div>
 
     <!-- DASHBOARD -->
-    <section id="v_dash">
+    <section id="v_dash" class="hidden">
       <div class="hero"><div><h1 id="greet">Namaste 👋</h1><p id="dSub"></p></div></div>
       <section class="kpis" id="kpis"></section>
       <div class="dash">
@@ -570,7 +569,7 @@ document.addEventListener("click",()=>{try{if("Notification" in window&&Notifica
 function toast(m,bad){const t=$("toast");t.textContent=m;t.className="toast"+(bad?" bad":"");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.add("hidden"),3000)}
 
 /* ---------- state ---------- */
-let user,unsubs=[],all=[],recs=[],subs=[],revs=[],qs=[],loaded=false,view="dash",cChip="customer",cQ="",cMoreOn=false,openProp="",cShown=60,editId="",pEditId="",qProp=null,ibMode="sub",mMode="c2p",mStatus="New",mLinks=[],photos=[],wState={},pOrigVideo="";
+let user,unsubs=[],all=[],recs=[],subs=[],revs=[],qs=[],loaded=false,view="props",cChip="customer",cQ="",cMoreOn=false,openProp="",cShown=60,editId="",pEditId="",qProp=null,ibMode="sub",mMode="c2p",mStatus="New",mLinks=[],photos=[],wState={},pOrigVideo="";
 const isAdmin=u=>u?.email&&ADMIN_EMAILS.map(x=>x.toLowerCase()).includes(u.email.toLowerCase());
 const codeNum=c=>{const m=String(c||"").match(/(\d+)$/);return m?Number(m[1]):0};
 const fmtCode=n=>"JPC-"+String(n).padStart(3,"0");
@@ -1261,7 +1260,7 @@ document.addEventListener("click",async e=>{
 document.addEventListener("keydown",e=>{
   if(e.key==="Escape"){["mo","po","qo","so","wo","ko"].forEach(i=>$(i).classList.add("hidden"));return}
 });
-dash();renderProps();renderContacts();
+dash();renderProps();renderContacts();setView("props");
 
 </script>
 </body>

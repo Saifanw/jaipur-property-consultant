@@ -294,8 +294,8 @@ h1{font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-.7px;color:v
       <div class="lang-toggle lt-light" data-lang-toggle role="group" aria-label="Language"></div>
       <a class="nav-link" href="properties.html" data-i18n="nav.properties">Properties</a>
       <a class="nav-link" href="partner.html" data-i18n="nav.sell">Sell &amp; earn</a>
-      <a class="btn btn-gold hd-call" style="padding:10px 16px" href="tel:+916350566010"><svg class="icon"><use href="#i-phone"/></svg><span data-i18n="nav.call">Call Now</span></a>
-      <a class="btn btn-green" style="padding:10px 16px" target="_blank" rel="noopener" href="https://wa.me/916350566010?text=Hello%2C%20I%20want%20property%20details%20in%20Jaipur."><svg class="icon fill"><use href="#i-wa"/></svg><span data-i18n="wa">WhatsApp</span></a>
+      <a class="btn btn-gold hd-call" style="padding:10px 16px" href="tel:+919024719937"><svg class="icon"><use href="#i-phone"/></svg><span data-i18n="nav.call">Call Now</span></a>
+      <a class="btn btn-green" style="padding:10px 16px" target="_blank" rel="noopener" href="https://wa.me/919024719937?text=Hello%2C%20I%20want%20property%20details%20in%20Jaipur."><svg class="icon fill"><use href="#i-wa"/></svg><span data-i18n="wa">WhatsApp</span></a>
     </div>
   </div>
 </header>
@@ -304,7 +304,7 @@ h1{font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-.7px;color:v
   <div class="state" id="loading"><h1>Loading property…</h1><p>Please wait a moment.</p></div>
 </main>
 
-<footer class="footer mini-foot"><div class="container"><div class="mf-links"><a href="tel:+916350566010">6350566010</a><a href="mailto:saif.anwar1618@gmail.com">saif.anwar1618@gmail.com</a><a href="index.html" data-i18n="home">Home</a></div><div class="mf-bottom"><span data-i18n="foot.rights">© 2026 Jaipur Property Consultant</span></div></div></footer>
+<footer class="footer mini-foot"><div class="container"><div class="mf-links"><a href="tel:+919024719937">9024719937</a><a href="mailto:saif.anwar1618@gmail.com">saif.anwar1618@gmail.com</a><a href="index.html" data-i18n="home">Home</a></div><div class="mf-bottom"><span data-i18n="foot.rights">© 2026 Jaipur Property Consultant</span></div></div></footer>
 <div class="mobile-bar" id="mobileBar" style="display:none"></div>
 
 <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
@@ -380,7 +380,7 @@ const ago=s=>{if(!s)return"just now";const d=Math.max(0,Date.now()/1000-s);if(d<
 function thread(r,txt,stars){const nm=String(r.name||"Customer").trim()||"Customer",reps=Array.isArray(r.replies)&&r.replies.length?r.replies:(r.answer?[{text:r.answer,at:(r.answeredAt?.seconds||0)*1000}]:[]);
   return`<div class="cm"><div class="av">${esc(nm[0].toUpperCase())}</div><div class="bd"><div class="bub"><b>${esc(nm)}</b>${stars?`<span class="stars">${"★".repeat(stars)}${"☆".repeat(5-stars)}</span>`:""}<p>${esc(txt)}</p></div><div class="mt">${ago((r.askedAt||r.submittedAt)?.seconds)}</div>${reps.map(x=>`<div class="cm rp"><div class="av own">JPC</div><div class="bd"><div class="bub own"><b>Jaipur Property Consultant<span class="ow">✓ Owner</span></b><p>${esc(x.text)}</p></div><div class="mt">${ago((x.at||0)/1000)}</div></div></div>`).join("")}</div></div>`}
 const isAdm=(()=>{try{return localStorage.getItem("jpc_admin")==="1"}catch(e){return false}})();
-const WA="916350566010";
+const WA="919024719937";
 const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 
 const id=new URLSearchParams(location.search).get("id");
@@ -444,7 +444,7 @@ else getDoc(doc(db,"publicRequirements",id)).then(s=>{
   const legalHtml=legal.length?`<section class="panel"><h2>Legal &amp; documents</h2><div class="legal">${legal.map(([l,v])=>{const ok=!/not|no\b|enquiry|process/i.test(v);return`<div class="lg ${ok?"ok":"nt"}"><i>${ok?"✓":"i"}</i><div><b>${esc(l)}</b><span>${esc(v)}</span></div></div>`}).join("")}</div><p class="fine">Please verify original documents, ownership and registry status before buying. We help you with the verification.</p></section>`:"";
   const nearby=String(p.nearby||"").split(/\n|;/).map(tidy1).filter(Boolean).slice(0,10);
   const locHtml=nearby.length?`<section class="panel"><h2>Location &amp; nearby</h2>${nearby.length?`<ul class="near">${nearby.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`:""}</section>`:"";
-  const PHN=S.phone||"6350566010",visitMsg=`Hello, I want to book a site visit for the ${type} in ${area}${p.code?" (Ref "+p.code+")":""}. Please tell me a suitable time.`;
+  const PHN=S.phone||"9024719937",visitMsg=`Hello, I want to book a site visit for the ${type} in ${area}${p.code?" (Ref "+p.code+")":""}. Please tell me a suitable time.`;
   const pr0=Number(p.budgetMax??p.budgetMin)||0;
   const faqs=[["What is the final price?",`The listed price is ${price}${pgaj?" ("+pgaj.replace("≈ ","approx. ")+")":""}. The final price is discussed after a site visit, so call or WhatsApp us for the best deal.`],
     SZ.gaj?["What is the exact size?",`${szTxt}.`]:null,
@@ -505,7 +505,7 @@ else getDoc(doc(db,"publicRequirements",id)).then(s=>{
       <aside class="side"><div class="side-card">
         <div class="lab">${isSeller?"Price":"Budget"}</div><div class="val">${esc(price)}</div>
         <a class="btn btn-green btn-block" target="_blank" rel="noopener" id="enqBtn" href="${wa(msg)}">${ico("wa","fill")}Enquire on WhatsApp</a>
-        <a class="btn btn-gold btn-block" href="tel:+916350566010">${ico("phone")}Call 6350566010</a>
+        <a class="btn btn-gold btn-block" href="tel:+919024719937">${ico("phone")}Call 9024719937</a>
         <div class="share-row"><a class="btn btn-light" id="shareWa" target="_blank" rel="noopener">${ico("share")}Share</a><button class="btn btn-light" type="button" id="copyBtn">${ico("link")}Copy link</button></div>
         <button class="btn btn-light btn-block" type="button" id="saveBtn" style="margin-top:8px">${ico("heart")}<span>Save property</span></button>
         ${isSeller?`<a class="btn btn-gold btn-block" id="visitBtn" target="_blank" rel="noopener" style="margin-top:8px" href="${wa(visitMsg)}">📅 Book a free site visit</a><button class="btn btn-light btn-block" type="button" id="printBtn" style="margin-top:8px" onclick="window.print()">🖨 Print / save as PDF</button>
@@ -517,7 +517,7 @@ else getDoc(doc(db,"publicRequirements",id)).then(s=>{
       </div></aside>
     </div>`;
   $("mobileBar").style.display="";
-  $("mobileBar").innerHTML=`<a class="c" href="tel:+916350566010">${ico("phone")}Call</a><a class="w" target="_blank" rel="noopener" href="${wa(msg)}">${ico("wa","fill")}Enquire</a>`;
+  $("mobileBar").innerHTML=`<a class="c" href="tel:+919024719937">${ico("phone")}Call</a><a class="w" target="_blank" rel="noopener" href="${wa(msg)}">${ico("wa","fill")}Enquire</a>`;
   if(window.matchMedia("(min-width:641px)").matches)$("mobileBar").style.display="none";
 
   if(imgs.length){
@@ -536,7 +536,7 @@ else getDoc(doc(db,"publicRequirements",id)).then(s=>{
   function shareMsg(){const L=[`🏡 *${title}*`,`💰 ${price}${pgaj?" ("+pgaj.replace("≈ ","")+")":""}`];
     if(szTxt)L.push("📐 "+szTxt);const fc=p.facing||tidy1(p.roadFacing);if(fc)L.push("🧭 "+fc+(p.roadWidth?" | Road "+tidy1(p.roadWidth):""));
     const lg=[p.pattaType,p.registry].filter(Boolean).join(" | ");if(lg)L.push("📄 "+lg);
-    L.push("","👉 Photos & full details:",shareUrl,"",`📞 Jaipur Property Consultant: ${(window.SITE&&SITE.phone)||"6350566010"}`);return L.join("\n")}
+    L.push("","👉 Photos & full details:",shareUrl,"",`📞 Jaipur Property Consultant: ${(window.SITE&&SITE.phone)||"9024719937"}`);return L.join("\n")}
   function openShare(){const el=$("shPanel");if(!el)return;el.scrollIntoView({behavior:"smooth",block:"center"});el.style.outline="3px solid var(--gold2)";setTimeout(()=>el.style.outline="",1400)}
   /* ---------- PREMIUM SLIDES: fullscreen presentation of this property (cover, photos, details, contact) ---------- */
   const slidesUrl=(()=>{const u=new URL(shareUrl);u.searchParams.set("slides","1");return u.href})();

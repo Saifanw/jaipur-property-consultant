@@ -10,12 +10,12 @@ window.SITE = {
     tagline: "Plots, land & property in Jaipur",
     appName: "Apna Ghar"          // future app name (shown nowhere until you launch)
   },
-  phone: "6350566010",
+  phone: "9024719937",
   email: "saif.anwar1618@gmail.com",   // shown in contact section + footer
   adminEmails: ["saif.anwar1618@gmail.com"],   // only used to show "Edit" buttons to you on the public site (real security = firestore.rules)
   firebase: {apiKey:"AIzaSyBVkbB7kLROVu_dB-ghT906PHRSq2kscnU",authDomain:"jaipur-property-consultant.firebaseapp.com",projectId:"jaipur-property-consultant",storageBucket:"jaipur-property-consultant.firebasestorage.app",messagingSenderId:"502971407075",appId:"1:502971407075:web:ee4dabc90db9f592ebc3d6"},
   analytics: { geo: true },        // approx. city/state/country for visitors (no IP stored). Set false to switch off.
-  whatsapp: "916350566010",
+  whatsapp: "919024719937",
   address: "58A, Gosai Marg, Udyog Nagar, Jhotwara, Jaipur 302012",
   siteUrl: "",                     // your public website, e.g. "https://jaipurpropertyconsultant.in" (used in WhatsApp links sent from Admin)
   mapUrl: "",                      // optional Google Maps link

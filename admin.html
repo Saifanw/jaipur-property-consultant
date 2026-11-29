@@ -914,7 +914,7 @@ function genAd(kind,lang){
   const lines=s=>v(s).split(/\n|;/).map(x=>x.trim()).filter(Boolean);
   const link=pEditId&&$("p_pub").checked?PUBLIC_BASE()+"property.html?id="+encodeURIComponent(pEditId)+"&v="+verOf({budgetMin:getMoney("p_price"),budgetMax:getMoney("p_price"),availability:$("p_av").value,publicImageUrls:(propById(pEditId)||{}).publicImageUrls}):"";
   const code=pEditId?(propById(pEditId)?.code||""):"";
-  const phone=(window.SITE&&SITE.phone)||"6350566010";
+  const phone=(window.SITE&&SITE.phone)||"9024719937";
   const roadLine=[v("p_facing")||v("p_road"),v("p_roadw")?L.road+" "+v("p_roadw"):"",v("p_corner")==="Yes"?L.corner:""].filter(Boolean).join(" | ");
   const out=[];
   out.push((wa?"🏡 ":"")+B(`${type} ${L.sale} — ${area}, ${city}`));
